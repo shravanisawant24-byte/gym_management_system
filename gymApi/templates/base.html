@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gym Management</title>
+</head>
+<body>
+    <h1>Gym Management System</h1>
+    <nav>
+        <a href="{% url 'gym_list' %}">All Members</a> |
+        <a href="{% url 'gym_create' %}">Add Member</a> |
+        <a href="/api/memberships/">REST API</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+</html>

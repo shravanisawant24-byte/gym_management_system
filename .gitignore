@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secret credentials
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Database
+*.sqlite3
+
+# Editor
+.vscode/
+.idea/
+
+# Archives
+*.zip
